@@ -94,15 +94,16 @@ Anota qué ocurre en cada caso.
 
 ### Paso 3: entender los archivos principales
 
-| Archivo | Función |
-|---|---|
-| `index.html` | Define la estructura del formulario y las secciones de la página. |
-| `css/styles.css` | Controla colores, tamaños, distribución y estados visuales. |
-| `js/data.js` | Guarda listas de talleres, horarios, municipios y mensajes. |
-| `js/validators.js` | Contiene las reglas que aceptan o rechazan datos. |
-| `js/storage.js` | Guarda, lee, elimina y exporta datos usando `localStorage`. |
-| `js/ui.js` | Muestra errores, tabla, estadísticas, resumen y notificaciones. |
-| `js/app.js` | Coordina todos los archivos y responde a eventos del usuario. |
+| Archivo       | Función                                     |
+| ------------- | ------------------------------------------- |
+| index.html    | Estructura del formulario y la página       |
+| styles.css    | Diseño visual                               |
+| data.js       | Datos base (talleres, municipios, mensajes) |
+| validators.js | Reglas de validación                        |
+| storage.js    | Manejo de localStorage                      |
+| ui.js         | Interfaz visual                             |
+| app.js        | Coordinador principal                       |
+
 
 ### Paso 4: modificar el proyecto
 
@@ -130,13 +131,12 @@ Nunca entregues un cambio que no hayas probado.
 
 Debes tomar capturas de:
 
-- Proyecto abierto en VS Code.
-- Formulario ejecutándose en navegador.
-- Formulario con errores.
-- Formulario con registro correcto.
-- Tabla de registros funcionando.
-- Consola del navegador sin errores.
-- Código modificado.
+- Proyecto_abierto.png
+- formulario_ejecutado.png
+- formulario_registro_correcto.png
+- tabla_de_registros_funcionando.png
+- consola_sin_errores
+- codigo_mofidicado.png
 
 ### Paso 6: completar evidencias
 

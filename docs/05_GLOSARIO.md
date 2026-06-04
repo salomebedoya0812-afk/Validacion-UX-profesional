@@ -1,19 +1,28 @@
 # Glosario técnico
 
-| Concepto | Definición |
-|---|---|
-| HTML | Lenguaje que estructura el contenido de una página web. |
-| CSS | Lenguaje que define estilos visuales: colores, tamaños, distribución y responsive. |
-| JavaScript | Lenguaje que permite interacción y lógica en el navegador. |
-| Formulario | Conjunto de campos que recoge datos del usuario. |
-| Validación | Proceso de comprobar si un dato cumple reglas. |
-| Integridad de datos | Calidad de los datos para que sean correctos, completos, coherentes y útiles. |
-| UX | Experiencia de usuario: facilidad y claridad al usar un sistema. |
-| localStorage | Almacenamiento del navegador que conserva datos localmente. |
-| Evento | Acción que ocurre en la página, como escribir, hacer clic o enviar un formulario. |
-| DOM | Representación de la página que JavaScript puede leer y modificar. |
-| Depuración | Proceso de encontrar, analizar y corregir errores. |
-| Caso de prueba | Situación diseñada para comprobar si el sistema funciona correctamente. |
-| Duplicado | Registro repetido que afecta la calidad de la información. |
-| Responsive | Capacidad de adaptarse a diferentes tamaños de pantalla. |
-| Accesibilidad | Diseño que permite que más personas puedan usar la aplicación. |
+# Glosario técnico – Semana 13
+
+| Concepto            | Definición                                                                                                                                                                                                                        |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| HTML                | Lenguaje de marcado que estructura el contenido de una página web mediante elementos como formularios, botones, tablas y textos. En este proyecto se utiliza para construir el formulario de inscripción y la tabla de registros. |
+| CSS                 | Lenguaje utilizado para definir la apariencia visual de una página web, incluyendo colores, tamaños, espacios, tipografías y adaptación a diferentes dispositivos.                                                                |
+| JavaScript          | Lenguaje de programación que permite agregar lógica e interacción a una página web. En este proyecto controla las validaciones, el almacenamiento y la actualización de la interfaz.                                              |
+| Formulario          | Conjunto de campos que permiten capturar información del usuario. En el proyecto recoge datos personales y datos del taller.                                                                                                      |
+| Validación          | Proceso mediante el cual se verifica que la información ingresada cumpla ciertas reglas antes de ser guardada.                                                                                                                    |
+| Integridad de datos | Característica que garantiza que la información almacenada sea correcta, completa, coherente y útil para su posterior uso.                                                                                                        |
+| UX                  | User Experience o Experiencia de Usuario. Se refiere a la facilidad, comodidad y satisfacción que tiene una persona al utilizar una aplicación o sistema.                                                                         |
+| localStorage        | Mecanismo de almacenamiento del navegador que permite guardar información localmente incluso después de cerrar la página.                                                                                                         |
+| Evento              | Acción que ocurre en la página y que puede ser detectada por JavaScript, como hacer clic, escribir texto o enviar un formulario.                                                                                                  |
+| DOM                 | Document Object Model. Es la representación de la estructura HTML que JavaScript puede leer, modificar y actualizar dinámicamente.                                                                                                |
+| Depuración          | Proceso de identificar, analizar y corregir errores en el código para garantizar el correcto funcionamiento de la aplicación.                                                                                                     |
+| Caso de prueba      | Situación diseñada para comprobar si una funcionalidad cumple con el comportamiento esperado.                                                                                                                                     |
+| Duplicado           | Registro repetido que afecta la calidad y confiabilidad de la información almacenada.                                                                                                                                             |
+| Responsive          | Capacidad que tiene una página web para adaptarse correctamente a diferentes tamaños de pantalla, como celulares, tabletas y computadores.                                                                                        |
+| Accesibilidad       | Conjunto de prácticas que permiten que una aplicación pueda ser utilizada por personas con diferentes capacidades físicas o cognitivas.                                                                                           |
+| Expresión regular   | Patrón utilizado para validar, buscar o reemplazar texto. En este proyecto se emplea para verificar formatos como el correo electrónico.                                                                                          |
+| Frontend            | Parte visible de una aplicación web con la que interactúa el usuario. Incluye HTML, CSS y JavaScript ejecutándose en el navegador.                                                                                                |
+| Backend             | Parte del sistema que se ejecuta en un servidor y se encarga de procesar datos, aplicar reglas de negocio y almacenar información.                                                                                                |
+| Campo obligatorio   | Campo que debe completarse para poder enviar correctamente un formulario.                                                                                                                                                         |
+| Mensaje de error    | Texto mostrado al usuario cuando una validación falla y es necesario corregir algún dato.                                                                                                                                         |
+| Barra de progreso   | Elemento visual que indica el porcentaje de avance en el diligenciamiento de un formulario.                                                                                                                                       |
+| Registro            | Conjunto de datos almacenados correspondientes a una inscripción realizada por un usuario.                                                                                                                                        |

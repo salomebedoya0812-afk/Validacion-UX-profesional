@@ -418,9 +418,9 @@ textarea:focus {
   BLOQUE 8: Estados de validación.
   is-valid e is-invalid conectan la lógica JS con señales visuales.
 */
-.is-valid {
-  border-color: var(--success) !important;
-  background: var(--success-soft);
+.is-invalid {
+  border: 2px solid #d62828;
+  background-color: #fff5f5;
 }
 
 .is-invalid {
@@ -619,6 +619,7 @@ th {
   Permite que la práctica funcione en pantallas pequeñas.
 */
 @media (max-width: 920px) {
+
   .hero__grid,
   .app-shell,
   .concept-grid,
@@ -639,6 +640,7 @@ th {
 }
 
 @media (max-width: 640px) {
+
   .form-grid,
   .summary-list div {
     grid-template-columns: 1fr;

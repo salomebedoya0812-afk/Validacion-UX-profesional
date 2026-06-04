@@ -125,6 +125,9 @@ window.AppValidators = (() => {
 
     if (!municipality) return result(false, "Escribe el municipio, barrio o vereda.");
     if (municipality.length < 3) return result(false, "El municipio o vereda debe tener mínimo 3 caracteres.");
+    if (!/^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$/.test(municipality)) {
+      return result(false, "El municipio solo puede contener letras y espacios.");
+    }
     if (/^[0-9]+$/.test(municipality)) return result(false, "El municipio o vereda no puede ser solo números.");
 
     return result(true);
